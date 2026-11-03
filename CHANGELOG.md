@@ -1,45 +1,52 @@
+## v1.16.0 (2026-11-03)
+
+### Feat
+
+- **audio**: captura WASAPI loopback independente de Stereo Mix/driver
+
 ## v1.15.0 (2026-10-25)
 
 ### Feat
 
-- **tracklist**: add hide/show toggle for the track list
+- botao para esconder e mostrar a lista de faixas
+
 ## v1.14.0 (2026-10-25)
 
 ### Feat
 
-- **player**: delete current track, playback EQ with input/playback switch, live VU meter on playback, volume harmonization, cut/split tracks and 5 repeat modes
+- eliminar faixa, EQ e VU na reproducao, harmonizacao de volume, cortar/dividir faixa e modos de repeticao
+
+## v1.13.1 (2026-10-25)
+
+### Feat
+
+- **logs**: anonimizacao reforcada, scanner bloqueante e HWID hasheado; adiciona politica de privacidade e testes
+- **privacy**: add EULA consent and settings toggle for anonymous log upload
+
 ## v1.13.0 (2026-09-24)
 
 ### Feat
 
 - **folders**: add hide/show toggle to folder sidebar
+
 ## v1.12.0 (2026-09-21)
 
 ### Feat
 
 - **audio-source**: add audio source selector (system/microphone/mixed)
+
 ## v1.11.0 (2026-09-13)
 
 ### Feat
 
 - **backend**: add single-instance lock, auto-resume, timer sync and pycaw support
-- **shutdown**: add save/discard modal and background recording overlay
-
-### Build
-
-- **pyinstaller**: fix tray icon bundling and clean specs
-
-### Fix
-
-- **timer**: sync elapsed time with backend on reconnect
-- **audio**: serve audio from subfolders and fix opus mime type
 
 ## v1.10.0 (2026-09-13)
 
 ### Feat
 
-- **windows-sound**: ignore Windows sounds during recording (pycaw)
-- **system-tray**: add tray icon with open/quit menu
+- **shutdown**: add save/discard modal and background recording overlay
+- **backend**: add single-instance lock, auto-resume, and pycaw support
 
 ## v1.9.0 (2026-09-13)
 
@@ -47,41 +54,12 @@
 
 - **silence**: add hide/show toggle to silence settings panel
 
-### Fix
-
-- **folders**: correct folder selection, player lookup and ffmpeg windows
-## v1.11.0 (2026-09-13)
-
-### Feat
-
-- **backend**: add single-instance lock, auto-resume, timer sync and pycaw support
-- **shutdown**: add save/discard modal and background recording overlay
-
-### Build
-
-- **pyinstaller**: fix tray icon bundling and clean specs
+## v1.8.3 (2026-09-13)
 
 ### Fix
 
-- **timer**: sync elapsed time with backend on reconnect
-- **audio**: serve audio from subfolders and fix opus mime type
+- **folders**: orrect folder selection, player lookup and ffmpeg windows
 
-## v1.10.0 (2026-09-13)
-
-### Feat
-
-- **windows-sound**: ignore Windows sounds during recording (pycaw)
-- **system-tray**: add tray icon with open/quit menu
-
-## v1.9.0 (2026-09-13)
-
-### Feat
-
-- **silence**: add hide/show toggle to silence settings panel
-
-### Fix
-
-- **folders**: correct folder selection, player lookup and ffmpeg windows
 ## v1.8.2 (2026-09-12)
 
 ### Fix
@@ -170,7 +148,3 @@
 ## v1.0.1 (2026-09-09)
 
 ## v1.0.0 (2026-09-09)
-
-
-
-
